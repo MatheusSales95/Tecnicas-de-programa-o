@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "target": "esnext",
+    "module": "CommonJS",
+    "moduleResolution": "node",
+    "esModuleInterop": true,   // Adicione esta linha para corrigir o erro
+    "allowSyntheticDefaultImports": true, // Recomendado para bibliotecas como Express
+    "strict": true,
+    "skipLibCheck": true,
+    "sourceMap": true,
+    "outDir": "./dist"
+  }
+}
